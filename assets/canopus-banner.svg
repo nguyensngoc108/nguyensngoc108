@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title">
+<title id="title">Canopus — Software Engineer</title>
+<rect width="1200" height="180" rx="12" fill="#101923"/>
+<path d="M48 144H1152" stroke="#334454"/>
+<g font-family="monospace">
+<text x="48" y="81" font-size="48" font-weight="700" letter-spacing="3" fill="#e6edf3">canopus</text>
+<text x="50" y="117" font-size="21" fill="#a9bdce">software engineer</text>
+</g>
+<g transform="translate(1080 83)" fill="none" stroke="#8eb9d8">
+<ellipse rx="60" ry="22" transform="rotate(-28)" opacity=".55"/>
+<path d="M0 -29L4 -4L29 0L4 4L0 29L-4 4L-29 0L-4 -4Z" fill="#e6edf3" stroke="none"/>
+<circle cx="44" cy="-29" r="3" fill="#8eb9d8" stroke="none"/>
+</g>
+</svg>
